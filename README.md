@@ -24,7 +24,7 @@ RANSAC's Rift Arena is a fast, low-poly arena shooter for offline play and local
 
 ## Get the playtest
 
-Download the matching [v0.10.5 playtest builds](https://github.com/Ransac4987/ransacs-rift-arena/releases/tag/v0.10.5). Use matching version numbers when playing together on LAN.
+Public playtest downloads are not available yet. When they’re published, the matching builds will be on the [Releases page](https://github.com/Ransac4987/ransacs-rift-arena/releases). Use matching version numbers when playing together on LAN.
 
 | Platform | Download format |
 | --- | --- |
