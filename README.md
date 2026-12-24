@@ -24,14 +24,18 @@ RANSAC's Rift Arena is a fast, low-poly arena shooter for offline play and local
 
 ## Get the playtest
 
-Download the [v0.10.15 public playtest](https://github.com/Ransac4987/ransacs-rift-arena/releases/tag/v0.10.15) for Android, Linux, or Windows. Use matching version numbers on all devices for LAN play.
+The v0.10.18 preview is available for Android, Linux and Windows. Use matching v0.10.18 packages for LAN play.
 
-| Platform | Download format |
+| Platform | Download |
 | --- | --- |
-| **Android** | Signed APK. Installs separately as Rift Arena Playtest and uses separate saves and settings. |
-| **Linux x86-64** | AppImage |
-| **Windows x86-64** | Portable ZIP. Extract it and keep the game data file with the executable. |
+| **Android** | [Signed APK](https://github.com/Ransac4987/ransacs-rift-arena/releases/download/v0.10.18-android-preview/Ransacs-Rift-Arena-v0.10.18-Android-Preview.apk). Installs separately as Rift Arena Preview; saves and settings are separate. |
+| **Linux x86-64** | [AppImage](https://github.com/Ransac4987/ransacs-rift-arena/releases/download/v0.10.18-desktop-preview/Ransacs-Rift-Arena-v0.10.18-Linux-x86_64.AppImage). Make executable and launch. |
+| **Windows x86-64** | [Portable ZIP](https://github.com/Ransac4987/ransacs-rift-arena/releases/download/v0.10.18-desktop-preview/Ransacs-Rift-Arena-v0.10.18-Windows-x86_64.zip). Extract it and keep the game data file with the executable. |
+
+Release notes and checksums: [Android Preview](https://github.com/Ransac4987/ransacs-rift-arena/releases/tag/v0.10.18-android-preview) · [Linux & Windows Preview](https://github.com/Ransac4987/ransacs-rift-arena/releases/tag/v0.10.18-desktop-preview).
 
 Open **LAN** from the title screen. On the same local network, choose **Host LAN** on one device and **Find nearby games** on the others. If discovery doesn't find the match, enter the host's local IPv4 address and select **Join LAN**.
 
-**Playtest status:** Native Windows launch, Windows-to-Android LAN play, and Windows performance still need hardware testing. The Windows playtest is unsigned.
+**Network security:** Use trusted LANs. Version 0.10.18 uses UDP port 25985 for local discovery and match traffic. Do not forward this port on your router or expose it to the public Internet. Only allow the needed game traffic on trusted private networks.
+
+**Playtest status:** Native Windows launch, Windows-to-Android LAN play, and physical-device performance still need hardware testing. The Windows playtest is unsigned.
